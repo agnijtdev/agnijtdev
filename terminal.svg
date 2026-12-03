@@ -86,15 +86,15 @@ text{font-family:"JetBrains Mono","DejaVu Sans Mono",Menlo,Consolas,"Courier New
 <rect width="860" height="1420" rx="8" fill="#000" stroke="#0f4d22"/>
 <rect x="1" y="1" width="858" height="32" rx="7" fill="#0a0f0a"/>
 <circle cx="20" cy="17" r="5" fill="#1f6b36"/><circle cx="38" cy="17" r="5" fill="#1f6b36"/><circle cx="56" cy="17" r="5" fill="#1f6b36"/>
-<text x="430.0" y="21" text-anchor="middle" class="dim">agnij@cet: ~</text>
+<text x="430.0" y="21" text-anchor="middle" class="dim">user: ~</text>
 <line x1="1" y1="33" x2="859" y2="33" stroke="#0f4d22"/>
 <g style="animation:e0 21.97s linear infinite"><text x="24" y="68" xml:space="preserve"><tspan class="dim">Last login: tonight, from github.com/agnijtdev</tspan></text></g>
 <g style="animation:e1 21.97s linear infinite" clip-path="url(#c1)"><text x="24" y="108" xml:space="preserve"><tspan class="pu">user</tspan><tspan class="pw">:~$ </tspan><tspan class="cm">whoami</tspan></text></g>
 <g style="animation:e2 21.97s linear infinite"><text x="24" y="128" xml:space="preserve"><tspan class="h">Agnij T Dev</tspan></text></g>
 <g style="animation:e3 21.97s linear infinite"><text x="24" y="148" xml:space="preserve"><tspan class="o">B.Tech Computer Science and Engineering | College of Engineering Trivandrum | CGPA </tspan><tspan class="h">9.36</tspan></text></g>
-<g style="animation:e4 21.97s linear infinite" clip-path="url(#c4)"><text x="24" y="188" xml:space="preserve"><tspan class="pu">usert</tspan><tspan class="pw">:~$ </tspan><tspan class="cm">help</tspan></text></g>
-<g style="animation:e5 21.97s linear infinite"><text x="24" y="208" xml:space="preserve"><tspan class="o">available commands:</tspan></text></g>
-<g style="animation:e6 21.97s linear infinite"><text x="24" y="228" xml:space="preserve"><tspan class="g">  about   education   projects   experience   skills   achievements   contact</tspan></text></g>
+<!-- <g style="animation:e4 21.97s linear infinite" clip-path="url(#c4)"><text x="24" y="188" xml:space="preserve"><tspan class="pu">usert</tspan><tspan class="pw">:~$ </tspan><tspan class="cm">help</tspan></text></g> -->
+<!-- <g style="animation:e5 21.97s linear infinite"><text x="24" y="208" xml:space="preserve"><tspan class="o">available commands:</tspan></text></g> -->
+<!-- <g style="animation:e6 21.97s linear infinite"><text x="24" y="228" xml:space="preserve"><tspan class="g">  about   education   projects   experience   skills   achievements   contact</tspan></text></g> -->
 <g style="animation:e7 21.97s linear infinite" clip-path="url(#c7)"><text x="24" y="268" xml:space="preserve"><tspan class="pu">user</tspan><tspan class="pw">:~$ </tspan><tspan class="cm">about</tspan></text></g>
 <g style="animation:e8 21.97s linear infinite"><text x="24" y="288" xml:space="preserve"><tspan class="o">I am a B.Tech Computer Science and Engineering student at the </tspan><tspan class="h">College of Engineering</tspan></text></g>
 <g style="animation:e9 21.97s linear infinite"><text x="24" y="308" xml:space="preserve"><tspan class="h">Trivandrum</tspan><tspan class="o"> (2023–2027), with a strong interest in </tspan><tspan class="h">software development</tspan><tspan class="o">,</tspan></text></g>
