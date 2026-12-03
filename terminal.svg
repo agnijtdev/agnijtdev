@@ -88,13 +88,159 @@ text{font-family:"JetBrains Mono","DejaVu Sans Mono",Menlo,Consolas,"Courier New
 <circle cx="20" cy="17" r="5" fill="#1f6b36"/><circle cx="38" cy="17" r="5" fill="#1f6b36"/><circle cx="56" cy="17" r="5" fill="#1f6b36"/>
 <text x="430.0" y="21" text-anchor="middle" class="dim">user: ~</text>
 <line x1="1" y1="33" x2="859" y2="33" stroke="#0f4d22"/>
+<!-- <g style="animation:e0 21.97s linear infinite"><text x="24" y="68" xml:space="preserve"><tspan class="dim">Last login: tonight, from github.com/agnijtdev</tspan></text></g> -->
+<g style="animation:e1 21.97s linear infinite" clip-path="url(#c1)"><text x="24" y="108" xml:space="preserve"><tspan class="pu">user</tspan><tspan class="pw">:~$ </tspan><tspan class="cm">whoami</tspan></text></g>
+<g style="animation:e2 21.97s linear infinite"><text x="24" y="128" xml:space="preserve"><tspan class="h">Agnij T Dev</tspan></text></g>
+<g style="animation:e3 21.97s linear infinite"><text x="24" y="148" xml:space="preserve"><tspan class="o">B.Tech Computer Science and Engineering | College of Engineering Trivandrum | CGPA </tspan><tspan class="h">9.36</tspan></text></g>
+<g style="animation:e4 21.97s linear infinite" clip-path="url(#c4)"><text x="24" y="188" xml:space="preserve"><tspan class="pu">usert</tspan><tspan class="pw">:~$ </tspan><tspan class="cm">help</tspan></text></g>
+<g style="animation:e5 21.97s linear infinite"><text x="24" y="208" xml:space="preserve"><tspan class="o">available commands:</tspan></text></g>
+<g style="animation:e6 21.97s linear infinite"><text x="24" y="228" xml:space="preserve"><tspan class="g">  about   education   projects   experience   skills   achievements   contact</tspan></text></g>
+<g style="animation:e7 21.97s linear infinite" clip-path="url(#c7)"><text x="24" y="268" xml:space="preserve"><tspan class="pu">user</tspan><tspan class="pw">:~$ </tspan><tspan class="cm">about</tspan></text></g>
+<g style="animation:e8 21.97s linear infinite"><text x="24" y="288" xml:space="preserve"><tspan class="o">I am a B.Tech Computer Science and Engineering student at the </tspan><tspan class="h">College of Engineering</tspan></text></g>
+<g style="animation:e9 21.97s linear infinite"><text x="24" y="308" xml:space="preserve"><tspan class="h">Trivandrum</tspan><tspan class="o"> (2023–2027), with a strong interest in </tspan><tspan class="h">software development</tspan><tspan class="o">,</tspan></text></g>
+<g style="animation:e10 21.97s linear infinite"><text x="24" y="328" xml:space="preserve"><tspan class="h">cybersecurity</tspan><tspan class="o">, and </tspan><tspan class="h">computer networks</tspan><tspan class="o">. I enjoy exploring how technology works,</tspan></text></g>
+<g style="animation:e11 21.97s linear infinite"><text x="24" y="348" xml:space="preserve"><tspan class="o">solving practical problems, and building solutions that are both efficient and</tspan></text></g>
+<g style="animation:e12 21.97s linear infinite"><text x="24" y="368" xml:space="preserve"><tspan class="o">reliable. My interests span areas such as </tspan><tspan class="h">network security</tspan><tspan class="o">, </tspan><tspan class="h">intelligent systems</tspan><tspan class="o">,</tspan></text></g>
+<g style="animation:e13 21.97s linear infinite"><text x="24" y="388" xml:space="preserve"><tspan class="o">and </tspan><tspan class="h">backend development</tspan><tspan class="o">, with a focus on strengthening my technical fundamentals</tspan></text></g>
+<g style="animation:e14 21.97s linear infinite"><text x="24" y="408" xml:space="preserve"><tspan class="o">through hands-on projects and continuous learning. I am always keen to explore</tspan></text></g>
+<g style="animation:e15 21.97s linear infinite"><text x="24" y="428" xml:space="preserve"><tspan class="o">new technologies, take on challenging problems, and turn ideas into practical</tspan></text></g>
+<g style="animation:e16 21.97s linear infinite"><text x="24" y="448" xml:space="preserve"><tspan class="o">solutions.</tspan></text></g>
+<g style="animation:e17 21.97s linear infinite" clip-path="url(#c17)"><text x="24" y="488" xml:space="preserve"><tspan class="pu">user</tspan><tspan class="pw">:~$ </tspan><tspan class="cm">education</tspan></text></g>
+<g style="animation:e18 21.97s linear infinite"><text x="24" y="508" xml:space="preserve"><tspan class="g">&gt; </tspan><tspan class="h">B.Tech, Computer Science and Engineering</tspan><tspan class="o">   CGPA </tspan><tspan class="h">9.36</tspan><tspan class="o">   Sep 2023 - Jun 2027</tspan></text></g>
+<g style="animation:e19 21.97s linear infinite"><text x="24" y="528" xml:space="preserve"><tspan class="o">  College of Engineering Trivandrum, Kerala</tspan></text></g>
+<g style="animation:e20 21.97s linear infinite"><text x="24" y="548" xml:space="preserve"><tspan class="g">&gt; </tspan><tspan class="h">Higher Secondary</tspan><tspan class="o"> (CBSE, Bio Maths)   </tspan><tspan class="h">96%</tspan><tspan class="o">   2021 - 2023</tspan></text></g>
+<g style="animation:e21 21.97s linear infinite"><text x="24" y="568" xml:space="preserve"><tspan class="g">&gt; </tspan><tspan class="h">High School</tspan><tspan class="o"> (CBSE)   </tspan><tspan class="h">94.6%</tspan><tspan class="o">   2020 - 2021</tspan></text></g>
+<g style="animation:e22 21.97s linear infinite" clip-path="url(#c22)"><text x="24" y="608" xml:space="preserve"><tspan class="pu">user</tspan><tspan class="pw">:~$ </tspan><tspan class="cm">projects</tspan></text></g>
+<g style="animation:e23 21.97s linear infinite"><text x="24" y="628" xml:space="preserve"><tspan class="g">## </tspan><tspan class="h">Self-Driving Dynamic Routing &amp; BGP over Secure Transport</tspan></text></g>
+<g style="animation:e24 21.97s linear infinite"><text x="24" y="648" xml:space="preserve"><tspan class="dim">   [Docker, BIRD, Python]</tspan></text></g>
+<g style="animation:e25 21.97s linear infinite"><text x="24" y="668" xml:space="preserve"><tspan class="g">- </tspan><tspan class="o">Docker virtual enterprise network: multi-area OSPF, eBGP, BFD, ECMP, GR, LLGR</tspan></text></g>
+<g style="animation:e26 21.97s linear infinite"><text x="24" y="688" xml:space="preserve"><tspan class="g">- </tspan><tspan class="h">72 ms</tspan><tspan class="o"> avg BFD failure detection; OSPF blackhole recovery </tspan><tspan class="h">-93%</tspan><tspan class="o">, packet loss </tspan><tspan class="h">-92%</tspan></text></g>
+<g style="animation:e27 21.97s linear infinite"><text x="24" y="708" xml:space="preserve"><tspan class="g">- </tspan><tspan class="o">BGP over TCP, TLS, QUIC, TLS-AO (static/dynamic) tested on </tspan><tspan class="h">13,104</tspan><tspan class="o"> prefixes</tspan></text></g>
+<g style="animation:e28 21.97s linear infinite"><text x="24" y="728" xml:space="preserve"><tspan class="g">- </tspan><tspan class="o">Anycast + Multihoming with certificate-driven config and automatic failover</tspan></text></g>
+<g style="animation:e29 21.97s linear infinite"><text x="24" y="768" xml:space="preserve"><tspan class="g">## </tspan><tspan class="h">MalVision</tspan></text></g>
+<g style="animation:e30 21.97s linear infinite"><text x="24" y="788" xml:space="preserve"><tspan class="dim">   [Python, TensorFlow/Keras, Flask, VGG16]</tspan></text></g>
+<g style="animation:e31 21.97s linear infinite"><text x="24" y="808" xml:space="preserve"><tspan class="g">- </tspan><tspan class="o">.exe/.dll binaries to grayscale images: static malware analysis, no sandbox</tspan></text></g>
+<g style="animation:e32 21.97s linear infinite"><text x="24" y="828" xml:space="preserve"><tspan class="g">- </tspan><tspan class="o">Fine-tuned VGG16 on Malimg: </tspan><tspan class="h">97.28%</tspan><tspan class="o"> test accuracy across 25 families</tspan></text></g>
+<g style="animation:e33 21.97s linear infinite"><text x="24" y="848" xml:space="preserve"><tspan class="g">- </tspan><tspan class="o">Flask + Bootstrap web app with real-time classification and confidence scores</tspan></text></g>
+<g style="animation:e34 21.97s linear infinite" clip-path="url(#c34)"><text x="24" y="888" xml:space="preserve"><tspan class="pu">user</tspan><tspan class="pw">:~$ </tspan><tspan class="cm">experience</tspan></text></g>
+<g style="animation:e35 21.97s linear infinite"><text x="24" y="908" xml:space="preserve"><tspan class="g">[Jan 2026 - now]     </tspan><tspan class="o">Vice Chairperson, IEEE Student Branch CET</tspan></text></g>
+<g style="animation:e36 21.97s linear infinite"><text x="24" y="928" xml:space="preserve"><tspan class="g">[Jun 2026 - now]     </tspan><tspan class="o">Secretary, Chaturanga CET</tspan></text></g>
+<g style="animation:e37 21.97s linear infinite"><text x="24" y="948" xml:space="preserve"><tspan class="g">[Mar 2026]           </tspan><tspan class="o">HPE Career Preview Program (self-driving routing project)</tspan></text></g>
+<g style="animation:e38 21.97s linear infinite"><text x="24" y="968" xml:space="preserve"><tspan class="g">[Aug 2025-Jun 2026]  </tspan><tspan class="o">Web Team, ISTE CET</tspan></text></g>
+<g style="animation:e39 21.97s linear infinite"><text x="24" y="988" xml:space="preserve"><tspan class="g">[Feb 2025-Jun 2026]  </tspan><tspan class="o">Vice Treasurer, GLITCH CET</tspan></text></g>
+<g style="animation:e40 21.97s linear infinite" clip-path="url(#c40)"><text x="24" y="1028" xml:space="preserve"><tspan class="pu">usert</tspan><tspan class="pw">:~$ </tspan><tspan class="cm">skills</tspan></text></g>
+<g style="animation:e41 21.97s linear infinite"><text x="24" y="1048" xml:space="preserve"><tspan class="o">{</tspan></text></g>
+<g style="animation:e42 21.97s linear infinite"><text x="24" y="1068" xml:space="preserve"><tspan class="o">  </tspan><tspan class="h">&quot;languages&quot;</tspan><tspan class="o">:  [</tspan><tspan class="g">&quot;Python&quot;, &quot;C&quot;, &quot;Java&quot;</tspan><tspan class="o">],</tspan></text></g>
+<g style="animation:e43 21.97s linear infinite"><text x="24" y="1088" xml:space="preserve"><tspan class="o">  </tspan><tspan class="h">&quot;frameworks&quot;</tspan><tspan class="o">: [</tspan><tspan class="g">&quot;React&quot;, &quot;Tailwind CSS&quot;, &quot;Flask&quot;, &quot;TensorFlow/Keras&quot;</tspan><tspan class="o">],</tspan></text></g>
+<g style="animation:e44 21.97s linear infinite"><text x="24" y="1108" xml:space="preserve"><tspan class="o">  </tspan><tspan class="h">&quot;networking&quot;</tspan><tspan class="o">: [</tspan><tspan class="g">&quot;OSPF&quot;, &quot;eBGP&quot;, &quot;BFD&quot;, &quot;QUIC&quot;, &quot;TLS&quot;, &quot;Docker&quot;, &quot;BIRD&quot;</tspan><tspan class="o">],</tspan></text></g>
+<g style="animation:e45 21.97s linear infinite"><text x="24" y="1128" xml:space="preserve"><tspan class="o">  </tspan><tspan class="h">&quot;concepts&quot;</tspan><tspan class="o">:   [</tspan><tspan class="g">&quot;DSA&quot;, &quot;OOP&quot;, &quot;DBMS&quot;, &quot;OS&quot;, &quot;Networking&quot;</tspan><tspan class="o">]</tspan></text></g>
+<g style="animation:e46 21.97s linear infinite"><text x="24" y="1148" xml:space="preserve"><tspan class="o">}</tspan></text></g>
+<g style="animation:e47 21.97s linear infinite" clip-path="url(#c47)"><text x="24" y="1188" xml:space="preserve"><tspan class="pu">user</tspan><tspan class="pw">:~$ </tspan><tspan class="cm">achievements</tspan></text></g>
+<g style="animation:e48 21.97s linear infinite"><text x="24" y="1208" xml:space="preserve"><tspan class="g">[*] </tspan><tspan class="h">Allianz Tech Championship 2025: WINNER</tspan><tspan class="o"> (AInsure, AI-based insurance platform)</tspan></text></g>
+<g style="animation:e49 21.97s linear infinite"><text x="24" y="1228" xml:space="preserve"><tspan class="g">[*] </tspan><tspan class="h">NPTEL, IIT Madras</tspan><tspan class="o">: Programming, DSA using Python (8 weeks)</tspan></text></g>
+<g style="animation:e50 21.97s linear infinite" clip-path="url(#c50)"><text x="24" y="1268" xml:space="preserve"><tspan class="pu">user</tspan><tspan class="pw">:~$ </tspan><tspan class="cm">contact</tspan></text></g>
+<g style="animation:e51 21.97s linear infinite"><text x="24" y="1288" xml:space="preserve"><tspan class="g">email     </tspan><tspan class="o">agnijtdev2006@gmail.com</tspan></text></g>
+<g style="animation:e52 21.97s linear infinite"><text x="24" y="1308" xml:space="preserve"><tspan class="g">github    </tspan><tspan class="o">github.com/agnijtdev</tspan></text></g>
+<g style="animation:e53 21.97s linear infinite"><text x="24" y="1328" xml:space="preserve"><tspan class="g">linkedin  </tspan><tspan class="o">linkedin.com/in/agnij</tspan></text></g>
+<g style="animation:e54 21.97s linear infinite"><text x="24" y="1348" xml:space="preserve"><tspan class="g">terminal  </tspan><tspan class="o">agnijtdev.github.io/terminal</tspan><tspan class="dim">   &lt;- the one you can type in</tspan></text></g>
+<g style="animation:e55 21.97s linear infinite"><text x="24" y="1388" xml:space="preserve"><tspan class="pu">agnij@cet</tspan><tspan class="pw">:~$ </tspan></text><rect class="cur" x="124.8" y="1376" width="9" height="16"/></g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowYWM1NWNhYS1hZjQzLTQzZjEtOWQ0NS1iM2RhNWJlZjE2MDcAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKzJM6BIT+bcFeludFjXppMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3YTFmMjc3Yi0yMmYxLTRmZWQtYmQ5MC1kNjQ4NTdhNjc2ZTlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo+FkdFIcE9aLq+zG4DgKTtQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgggGNyyCJg4Hzj1S7N2a5rIW8TjtrNvCaw7l7jtVs/u5akZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaH81KofM+O2aRSPagT+h/MQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOjn3zhvcWgGeqCO3P5Selxs6DFZwmHBpuGZw99fjxRhZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUpvZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjBhYzU1Y2FhLWFmNDMtNDNmMS05ZDQ1LWIzZGE1YmVmMTYwNy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmMyYzEzYzA1LTRlZDUtNGUyNi1iZWFjLTdiNjZhNGJiYjBiN3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCAY3LIImDgfOPVLs3ZrmshbxOO2s28JrDuXuO1Wz+7lqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggEjwj5HDsezHFzDXDOgxQX66pSTgjDeYondED9bCMHjKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg8LBILH7bW+pA/x4b26K0GFITUZmkhH5q3TSVZeplHSJ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCGr9Hdq9JKZdv6IPfAJ+/fJxC3xP9EhGp0olORFLDUkMylQQFdwA1wrDrvxBSLwpTmZRgcuhH3XK9vYtBcyP/o=</c2pa:manifest></metadata></svg><?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="1420" viewBox="0 0 860 1420" role="img" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<clipPath id="c1"><rect x="0" y="94" height="22" style="animation:k1 21.97s steps(6) infinite"/></clipPath>
+<clipPath id="c4"><rect x="0" y="174" height="22" style="animation:k4 21.97s steps(4) infinite"/></clipPath>
+<clipPath id="c7"><rect x="0" y="254" height="22" style="animation:k7 21.97s steps(5) infinite"/></clipPath>
+<clipPath id="c17"><rect x="0" y="474" height="22" style="animation:k17 21.97s steps(9) infinite"/></clipPath>
+<clipPath id="c22"><rect x="0" y="594" height="22" style="animation:k22 21.97s steps(8) infinite"/></clipPath>
+<clipPath id="c34"><rect x="0" y="874" height="22" style="animation:k34 21.97s steps(10) infinite"/></clipPath>
+<clipPath id="c40"><rect x="0" y="1014" height="22" style="animation:k40 21.97s steps(6) infinite"/></clipPath>
+<clipPath id="c47"><rect x="0" y="1174" height="22" style="animation:k47 21.97s steps(12) infinite"/></clipPath>
+<clipPath id="c50"><rect x="0" y="1254" height="22" style="animation:k50 21.97s steps(7) infinite"/></clipPath>
+</defs>
+<style>
+text{font-family:"JetBrains Mono","DejaVu Sans Mono",Menlo,Consolas,"Courier New",monospace;font-size:14px;white-space:pre}
+.cur{fill:#00ff41;animation:blink 1s steps(1) infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+.o{fill:#1fd655}.h{fill:#b8ffc9;font-weight:700}.g{fill:#00ff41}.dim{fill:#178a3a}
+.cm{fill:#d4ffdc}.pu{fill:#00ff41;font-weight:700}.pw{fill:#d4ffdc}
+@keyframes e0{0%,2.7310%{opacity:0}2.7312%,100%{opacity:1}}
+@keyframes e1{0%,5.0523%{opacity:0}5.0525%,100%{opacity:1}}
+@keyframes k1{0%,6.1903%{width:126.8px}8.1020%,100%{width:181.2px}}
+@keyframes e2{0%,9.6950%{opacity:0}9.6952%,100%{opacity:1}}
+@keyframes e3{0%,9.9681%{opacity:0}9.9683%,100%{opacity:1}}
+@keyframes e4{0%,12.2895%{opacity:0}12.2897%,100%{opacity:1}}
+@keyframes k4{0%,13.4274%{width:126.8px}15.2481%,100%{width:164.4px}}
+@keyframes e5{0%,16.8411%{opacity:0}16.8413%,100%{opacity:1}}
+@keyframes e6{0%,17.1142%{opacity:0}17.1144%,100%{opacity:1}}
+@keyframes e7{0%,19.4356%{opacity:0}19.4358%,100%{opacity:1}}
+@keyframes k7{0%,20.5735%{width:126.8px}22.3942%,100%{width:172.8px}}
+@keyframes e8{0%,23.9873%{opacity:0}23.9875%,100%{opacity:1}}
+@keyframes e9{0%,24.2604%{opacity:0}24.2606%,100%{opacity:1}}
+@keyframes e10{0%,24.5335%{opacity:0}24.5337%,100%{opacity:1}}
+@keyframes e11{0%,24.8066%{opacity:0}24.8068%,100%{opacity:1}}
+@keyframes e12{0%,25.0797%{opacity:0}25.0799%,100%{opacity:1}}
+@keyframes e13{0%,25.3528%{opacity:0}25.3530%,100%{opacity:1}}
+@keyframes e14{0%,25.6259%{opacity:0}25.6261%,100%{opacity:1}}
+@keyframes e15{0%,25.8990%{opacity:0}25.8992%,100%{opacity:1}}
+@keyframes e16{0%,26.1721%{opacity:0}26.1723%,100%{opacity:1}}
+@keyframes e17{0%,28.4934%{opacity:0}28.4936%,100%{opacity:1}}
+@keyframes k17{0%,29.6313%{width:126.8px}32.4989%,100%{width:206.4px}}
+@keyframes e18{0%,34.0919%{opacity:0}34.0921%,100%{opacity:1}}
+@keyframes e19{0%,34.3650%{opacity:0}34.3652%,100%{opacity:1}}
+@keyframes e20{0%,34.6381%{opacity:0}34.6383%,100%{opacity:1}}
+@keyframes e21{0%,34.9112%{opacity:0}34.9114%,100%{opacity:1}}
+@keyframes e22{0%,37.2326%{opacity:0}37.2328%,100%{opacity:1}}
+@keyframes k22{0%,38.3705%{width:126.8px}40.9194%,100%{width:198.0px}}
+@keyframes e23{0%,42.5125%{opacity:0}42.5127%,100%{opacity:1}}
+@keyframes e24{0%,42.7856%{opacity:0}42.7858%,100%{opacity:1}}
+@keyframes e25{0%,43.0587%{opacity:0}43.0589%,100%{opacity:1}}
+@keyframes e26{0%,43.3318%{opacity:0}43.3320%,100%{opacity:1}}
+@keyframes e27{0%,43.6049%{opacity:0}43.6051%,100%{opacity:1}}
+@keyframes e28{0%,43.8780%{opacity:0}43.8782%,100%{opacity:1}}
+@keyframes e29{0%,44.1511%{opacity:0}44.1513%,100%{opacity:1}}
+@keyframes e30{0%,44.4242%{opacity:0}44.4244%,100%{opacity:1}}
+@keyframes e31{0%,44.6973%{opacity:0}44.6975%,100%{opacity:1}}
+@keyframes e32{0%,44.9704%{opacity:0}44.9706%,100%{opacity:1}}
+@keyframes e33{0%,45.2435%{opacity:0}45.2437%,100%{opacity:1}}
+@keyframes e34{0%,47.5649%{opacity:0}47.5651%,100%{opacity:1}}
+@keyframes k34{0%,48.7028%{width:126.8px}51.8889%,100%{width:214.8px}}
+@keyframes e35{0%,53.4820%{opacity:0}53.4822%,100%{opacity:1}}
+@keyframes e36{0%,53.7551%{opacity:0}53.7553%,100%{opacity:1}}
+@keyframes e37{0%,54.0282%{opacity:0}54.0284%,100%{opacity:1}}
+@keyframes e38{0%,54.3013%{opacity:0}54.3015%,100%{opacity:1}}
+@keyframes e39{0%,54.5744%{opacity:0}54.5746%,100%{opacity:1}}
+@keyframes e40{0%,56.8958%{opacity:0}56.8960%,100%{opacity:1}}
+@keyframes k40{0%,58.0337%{width:126.8px}59.9454%,100%{width:181.2px}}
+@keyframes e41{0%,61.5385%{opacity:0}61.5387%,100%{opacity:1}}
+@keyframes e42{0%,61.8116%{opacity:0}61.8118%,100%{opacity:1}}
+@keyframes e43{0%,62.0847%{opacity:0}62.0849%,100%{opacity:1}}
+@keyframes e44{0%,62.3578%{opacity:0}62.3580%,100%{opacity:1}}
+@keyframes e45{0%,62.6309%{opacity:0}62.6311%,100%{opacity:1}}
+@keyframes e46{0%,62.9040%{opacity:0}62.9042%,100%{opacity:1}}
+@keyframes e47{0%,65.2253%{opacity:0}65.2255%,100%{opacity:1}}
+@keyframes k47{0%,66.3632%{width:126.8px}70.1866%,100%{width:231.6px}}
+@keyframes e48{0%,71.7797%{opacity:0}71.7799%,100%{opacity:1}}
+@keyframes e49{0%,72.0528%{opacity:0}72.0530%,100%{opacity:1}}
+@keyframes e50{0%,74.3741%{opacity:0}74.3743%,100%{opacity:1}}
+@keyframes k50{0%,75.5121%{width:126.8px}77.7424%,100%{width:189.6px}}
+@keyframes e51{0%,79.3355%{opacity:0}79.3357%,100%{opacity:1}}
+@keyframes e52{0%,79.6086%{opacity:0}79.6088%,100%{opacity:1}}
+@keyframes e53{0%,79.8817%{opacity:0}79.8819%,100%{opacity:1}}
+@keyframes e54{0%,80.1548%{opacity:0}80.1550%,100%{opacity:1}}
+@keyframes e55{0%,81.7934%{opacity:0}81.7936%,100%{opacity:1}}
+</style>
+<rect width="860" height="1420" rx="8" fill="#000" stroke="#0f4d22"/>
+<rect x="1" y="1" width="858" height="32" rx="7" fill="#0a0f0a"/>
+<circle cx="20" cy="17" r="5" fill="#1f6b36"/><circle cx="38" cy="17" r="5" fill="#1f6b36"/><circle cx="56" cy="17" r="5" fill="#1f6b36"/>
+<text x="430.0" y="21" text-anchor="middle" class="dim">agnij@cet: ~</text>
+<line x1="1" y1="33" x2="859" y2="33" stroke="#0f4d22"/>
 <g style="animation:e0 21.97s linear infinite"><text x="24" y="68" xml:space="preserve"><tspan class="dim">Last login: tonight, from github.com/agnijtdev</tspan></text></g>
 <g style="animation:e1 21.97s linear infinite" clip-path="url(#c1)"><text x="24" y="108" xml:space="preserve"><tspan class="pu">user</tspan><tspan class="pw">:~$ </tspan><tspan class="cm">whoami</tspan></text></g>
 <g style="animation:e2 21.97s linear infinite"><text x="24" y="128" xml:space="preserve"><tspan class="h">Agnij T Dev</tspan></text></g>
 <g style="animation:e3 21.97s linear infinite"><text x="24" y="148" xml:space="preserve"><tspan class="o">B.Tech Computer Science and Engineering | College of Engineering Trivandrum | CGPA </tspan><tspan class="h">9.36</tspan></text></g>
-<!-- <g style="animation:e4 21.97s linear infinite" clip-path="url(#c4)"><text x="24" y="188" xml:space="preserve"><tspan class="pu">usert</tspan><tspan class="pw">:~$ </tspan><tspan class="cm">help</tspan></text></g> -->
-<!-- <g style="animation:e5 21.97s linear infinite"><text x="24" y="208" xml:space="preserve"><tspan class="o">available commands:</tspan></text></g> -->
-<!-- <g style="animation:e6 21.97s linear infinite"><text x="24" y="228" xml:space="preserve"><tspan class="g">  about   education   projects   experience   skills   achievements   contact</tspan></text></g> -->
+<g style="animation:e4 21.97s linear infinite" clip-path="url(#c4)"><text x="24" y="188" xml:space="preserve"><tspan class="pu">usert</tspan><tspan class="pw">:~$ </tspan><tspan class="cm">help</tspan></text></g>
+<g style="animation:e5 21.97s linear infinite"><text x="24" y="208" xml:space="preserve"><tspan class="o">available commands:</tspan></text></g>
+<g style="animation:e6 21.97s linear infinite"><text x="24" y="228" xml:space="preserve"><tspan class="g">  about   education   projects   experience   skills   achievements   contact</tspan></text></g>
 <g style="animation:e7 21.97s linear infinite" clip-path="url(#c7)"><text x="24" y="268" xml:space="preserve"><tspan class="pu">user</tspan><tspan class="pw">:~$ </tspan><tspan class="cm">about</tspan></text></g>
 <g style="animation:e8 21.97s linear infinite"><text x="24" y="288" xml:space="preserve"><tspan class="o">I am a B.Tech Computer Science and Engineering student at the </tspan><tspan class="h">College of Engineering</tspan></text></g>
 <g style="animation:e9 21.97s linear infinite"><text x="24" y="308" xml:space="preserve"><tspan class="h">Trivandrum</tspan><tspan class="o"> (2023–2027), with a strong interest in </tspan><tspan class="h">software development</tspan><tspan class="o">,</tspan></text></g>
